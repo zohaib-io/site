@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Zohaib Khan, in 2036</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#123A8C;--deep:#0D2D70;--line:#8FB0EE;--soft:#C9D8F7;--white:#F6F4EF;--spark:#FFC08A;
+--serif:"Fraunces",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,monospace;--gut:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--blue);color:var(--white);font:400 19px/1.65 var(--serif);-webkit-font-smoothing:antialiased;
+background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px);background-size:48px 48px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--gut)}
+::selection{background:var(--spark);color:var(--deep)}
+:focus-visible{outline:2px solid var(--spark);outline-offset:4px}
+.stamp{border-bottom:1px solid #8FB0EE66;font:14px/1.5 var(--mono);color:var(--soft);padding:14px 0}
+.hero{display:grid;grid-template-columns:1fr minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(36px,6vh,72px);padding-bottom:clamp(56px,9vh,100px)}
+h1{font-weight:400;font-size:clamp(50px,7.2vw,88px);line-height:1;letter-spacing:-.02em}
+h1 em{display:block;color:var(--spark)}
+.lede{font-size:clamp(20px,2.1vw,24px);line-height:1.5;margin-top:28px;max-width:32ch}
+svg{width:100%;height:auto;display:block}
+svg .grid{fill:none;stroke:#8FB0EE;stroke-opacity:.28;stroke-dasharray:3 6}
+svg .earth{fill:none;stroke:var(--line);stroke-width:1.5}
+svg .path{fill:none;stroke:var(--white);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:var(--len);animation:fly 5s cubic-bezier(.4,0,.3,1) both}
+svg .way{fill:var(--blue);stroke:var(--white);stroke-width:2.5}
+svg .end{fill:var(--spark)}
+svg text{font:500 17px var(--mono);fill:var(--white);paint-order:stroke;stroke:var(--blue);stroke-width:6px}
+@keyframes fly{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
+figcaption{font:13.5px/1.5 var(--mono);color:var(--soft);text-align:center}
+section{border-top:1px solid #8FB0EE66;padding:clamp(56px,9vh,104px) 0}
+h2{font-weight:400;font-size:clamp(32px,4.4vw,50px);line-height:1.1;letter-spacing:-.015em;margin-bottom:clamp(28px,5vh,52px)}
+h3{font-weight:500;font-size:clamp(22px,2.4vw,27px);line-height:1.25}
+.day,.road{list-style:none}
+.day li,.road li{display:grid;grid-template-columns:120px minmax(0,60ch);gap:4px 36px}
+.day li+li{margin-top:30px}
+.day time{font:15px/2.05 var(--mono);color:var(--line)}
+.road li{padding-bottom:42px;position:relative}
+.road li:last-child{padding-bottom:0}
+.road time{font:500 18px/1.8 var(--mono);color:var(--spark)}
+.road p{margin-top:8px;color:var(--soft)}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:40px clamp(32px,6vw,80px)}
+.who p{margin-top:8px;color:var(--soft);max-width:44ch}
+.letter{background:var(--white);color:#1A1A17}
+.letter ::selection{color:#1A1A17}
+.letter .wrap{max-width:calc(62ch + 2*var(--gut))}
+.letter p{font-size:clamp(19px,1.9vw,21px);margin-bottom:1.15em}
+.letter .sign{font-style:italic;font-size:30px;margin:0}
+fieldset{border:0;max-width:640px}
+legend{font-size:20px;color:var(--soft);margin-bottom:20px}
+label{display:grid;grid-template-columns:26px 1fr;gap:16px;align-items:center;padding:16px 0;border-top:1px solid #8FB0EE66;cursor:pointer;line-height:1.4}
+label:last-of-type{border-bottom:1px solid #8FB0EE66}
+input{appearance:none;width:26px;height:26px;border:2px solid var(--line);border-radius:50%;cursor:pointer}
+input:checked{background:var(--spark);border-color:var(--spark);box-shadow:inset 0 0 0 4px var(--blue)}
+#count{font:15px/1.6 var(--mono);color:var(--soft);margin-top:22px;min-height:1.6em}
+@media(max-width:800px){
+ .hero,.who{grid-template-columns:1fr}
+ .day li,.road li{grid-template-columns:1fr}
+ .day time,.road time{line-height:1.5}
+ svg text{font-size:22px}
+}
+@media(prefers-reduced-motion:reduce){svg .path{animation:none}}
+</style>
+</head>
+<body>
+<p class="stamp"><span class="wrap" style="display:block">This is a blueprint, drawn on 7 December 2026. None of it has been built yet.</span></p>
+<main>
+<header class="wrap hero">
+  <div>
+    <h1>Zohaib Khan, <em>in 2036</em></h1>
+    <p class="lede">I design the computers that scientists use to ask questions nobody could ask before. My work runs in data centres, in open source, and on a mission that has left Earth.</p>
+  </div>
+  <figure><svg viewBox="-50 -10 670 600" role="img" aria-label="A spiral flight path that starts close to Earth in 2026 and widens with each loop until 2036">
+<g class="grid"><circle cx="300" cy="300" r="90"/><circle cx="300" cy="300" r="180"/><circle cx="300" cy="300" r="270"/><path d="M300 0V600M0 300H600"/></g>
+<circle cx="300" cy="300" r="24" class="earth"/><path class="earth" d="M276 300h48M300 276c-15 14-15 34 0 48M300 276c15 14 15 34 0 48"/>
+<path class="path" style="--len:2981" d="M292.0,345.3 289.8,345.0 287.6,344.6 285.4,344.1 283.2,343.5 281.0,342.9 278.8,342.1 276.7,341.2 274.6,340.2 272.5,339.2 270.5,338.0 268.5,336.7 266.6,335.3 264.7,333.8 262.9,332.3 261.1,330.6 259.4,328.9 257.8,327.0 256.3,325.1 254.9,323.1 253.5,321.0 252.3,318.8 251.1,316.6 250.1,314.3 249.1,311.9 248.3,309.5 247.5,307.0 246.9,304.4 246.4,301.9 246.1,299.3 245.8,296.6 245.7,294.0 245.7,291.3 245.9,288.6 246.2,285.9 246.6,283.2 247.1,280.4 247.8,277.8 248.6,275.1 249.6,272.4 250.6,269.8 251.9,267.3 253.2,264.7 254.7,262.3 256.3,259.8 258.0,257.5 259.9,255.2 261.9,253.0 264.0,250.9 266.2,248.9 268.5,247.0 270.9,245.2 273.5,243.5 276.1,241.9 278.8,240.4 281.6,239.1 284.5,237.9 287.5,236.8 290.5,235.8 293.6,235.1 296.7,234.4 299.9,233.9 303.1,233.6 306.4,233.4 309.7,233.4 313.0,233.5 316.3,233.8 319.6,234.3 323.0,234.9 326.2,235.7 329.5,236.7 332.8,237.8 336.0,239.1 339.1,240.6 342.2,242.2 345.2,244.0 348.2,245.9 351.1,248.0 353.9,250.3 356.6,252.7 359.1,255.2 361.6,257.9 364.0,260.7 366.2,263.6 368.3,266.7 370.2,269.9 372.0,273.2 373.7,276.6 375.2,280.1 376.5,283.6 377.6,287.3 378.6,291.0 379.4,294.8 380.0,298.7 380.4,302.6 380.7,306.6 380.7,310.5 380.6,314.5 380.2,318.5 379.7,322.5 378.9,326.5 378.0,330.5 376.8,334.4 375.5,338.3 373.9,342.2 372.2,346.0 370.3,349.7 368.1,353.4 365.8,356.9 363.3,360.4 360.6,363.7 357.8,367.0 354.7,370.1 351.6,373.0 348.2,375.9 344.7,378.5 341.0,381.1 337.3,383.4 333.3,385.6 329.3,387.5 325.1,389.3 320.9,390.9 316.5,392.3 312.1,393.5 307.6,394.4 303.0,395.2 298.3,395.7 293.6,396.0 288.9,396.1 284.2,395.9 279.4,395.5 274.7,394.9 270.0,394.0 265.3,392.9 260.6,391.6 256.0,390.0 251.4,388.2 246.9,386.2 242.5,383.9 238.2,381.4 234.0,378.7 229.9,375.8 225.9,372.6 222.1,369.3 218.4,365.7 214.9,362.0 211.6,358.1 208.4,354.0 205.4,349.7 202.7,345.2 200.1,340.6 197.8,335.9 195.6,331.1 193.8,326.1 192.1,321.0 190.7,315.8 189.5,310.5 188.6,305.1 188.0,299.7 187.6,294.3 187.5,288.7 187.7,283.2 188.1,277.7 188.8,272.1 189.8,266.6 191.1,261.1 192.6,255.7 194.4,250.3 196.5,245.0 198.8,239.7 201.4,234.6 204.3,229.5 207.4,224.6 210.8,219.9 214.4,215.3 218.3,210.8 222.4,206.5 226.7,202.4 231.2,198.5 235.9,194.8 240.9,191.4 246.0,188.2 251.3,185.2 256.7,182.4 262.3,179.9 268.1,177.7 273.9,175.8 279.9,174.1 286.0,172.8 292.2,171.7 298.4,170.9 304.7,170.4 311.0,170.3 317.4,170.4 323.8,170.9 330.1,171.6 336.5,172.7 342.8,174.1 349.1,175.8 355.3,177.9 361.4,180.2 367.4,182.9 373.3,185.8 379.1,189.1 384.8,192.6 390.3,196.4 395.6,200.5 400.7,204.9 405.6,209.6 410.3,214.5 414.8,219.6 419.1,225.0 423.1,230.6 426.8,236.4 430.3,242.4 433.4,248.6 436.3,255.0 438.9,261.5 441.1,268.2 443.1,275.0 444.7,281.9 446.0,288.9 446.9,296.0 447.5,303.1 447.7,310.3 447.6,317.6 447.2,324.8 446.3,332.1 445.2,339.3 443.6,346.5 441.7,353.6 439.5,360.6 436.9,367.6 433.9,374.5 430.7,381.2 427.0,387.8 423.1,394.2 418.8,400.4 414.2,406.5 409.3,412.3 404.1,417.9 398.6,423.3 392.8,428.4 386.8,433.3 380.5,437.8 374.0,442.1 367.2,446.1 360.3,449.7 353.1,453.0 345.8,456.0 338.3,458.6 330.6,460.8 322.9,462.7 315.0,464.2 307.0,465.3 299.0,466.0 290.9,466.4 282.7,466.3 274.6,465.9 266.4,465.0 258.3,463.8 250.2,462.1 242.2,460.1 234.3,457.6 226.4,454.8 218.7,451.5 211.1,447.9 203.7,443.9 196.5,439.5 189.4,434.8 182.6,429.7 176.0,424.3 169.7,418.5 163.6,412.4 157.8,406.0 152.4,399.3 147.2,392.3 142.4,385.1 137.9,377.6 133.7,369.8 130.0,361.9 126.6,353.7 123.6,345.4 121.0,336.9 118.8,328.2 117.1,319.5 115.7,310.6 114.8,301.6 114.4,292.6 114.3,283.5 114.8,274.4 115.6,265.4 116.9,256.3 118.7,247.3 120.9,238.3 123.5,229.5 126.6,220.7 130.1,212.1 134.1,203.7 138.4,195.4 143.2,187.3 148.4,179.4 154.0,171.8 159.9,164.4 166.3,157.3 173.0,150.5 180.0,144.0 187.4,137.9 195.1,132.1 203.1,126.6 211.3,121.6 219.8,116.9 228.6,112.7 237.6,108.8 246.8,105.4 256.2,102.5 265.8,99.9 275.4,97.9 285.2,96.3 295.1,95.2 305.1,94.6 315.1,94.5 325.2,94.8 335.2,95.7 345.3,97.0 355.2,98.9 365.1,101.2 374.9,104.0 384.6,107.3 394.2,111.1 403.6,115.4 412.7,120.1 421.7,125.3 430.4,130.9 438.9,136.9 447.1,143.4 455.0,150.3 462.6,157.6 469.8,165.3 476.6,173.3 483.1,181.7 489.2,190.4 494.9,199.5 500.1,208.8 504.9,218.4 509.2,228.3 513.1,238.3 516.4,248.6 519.3,259.1 521.7,269.7 523.5,280.4 524.8,291.3 525.6,302.3 525.9,313.2 525.6,324.3 524.8,335.3 523.4,346.3 521.5,357.3 519.1,368.2 516.1,379.0 512.6,389.6 508.6,400.1 504.0,410.5 499.0,420.6 493.4,430.5 487.4,440.1 480.8,449.4 473.8,458.5 466.4,467.2 458.5,475.6 450.2,483.6 441.5,491.2 432.4,498.4 422.9,505.1 413.1,511.4 403.0,517.3 392.5,522.6 381.8,527.4 370.9,531.8 359.7,535.6 348.3,538.8 336.7,541.5 325.0,543.7 313.2,545.3 301.2,546.3 289.2,546.7 277.2,546.5 265.1,545.8 253.1,544.4 241.1,542.5 229.2,540.0 217.4,536.9 205.8,533.2 194.3,528.9 183.0,524.1 171.9,518.7 161.1,512.8 150.5,506.3 140.2,499.3 130.3,491.8 120.7,483.8 111.5,475.3 102.7,466.4 94.3,457.0 86.4,447.2 79.0,437.0 72.0,426.4 65.5,415.5 59.6,404.2 54.2,392.6 49.3,380.8 45.1,368.7 41.4,356.3 38.3,343.8 35.8,331.1 34.0,318.3 32.7,305.3 32.1,292.3 32.1,279.3 32.8,266.2 34.1,253.1"/>
+<circle cx="292.0" cy="345.3" r="5" class="way"/><text x="287.3" y="378.0" text-anchor="middle">2026</text>
+<circle cx="368.3" cy="266.7" r="5" class="way"/><text x="404.4" y="255.1" text-anchor="middle">2027</text>
+<circle cx="196.5" cy="245.0" r="5" class="way"/><text x="161.2" y="232.2" text-anchor="middle">2028</text>
+<circle cx="322.9" cy="462.7" r="5" class="way"/><text x="326.6" y="494.9" text-anchor="middle">2030</text>
+<circle cx="455.0" cy="150.3" r="5" class="way"/><text x="481.6" y="130.7" text-anchor="middle">2033</text>
+<circle cx="34.1" cy="253.1" r="8" class="end"/><text x="-7.0" y="251.9" text-anchor="middle">2036</text>
+</svg><figcaption>Flight path of a spacecraft with a very small engine</figcaption></figure>
+</header>
+
+<section><div class="wrap">
+  <h2>An ordinary Tuesday</h2>
+  <ol class="day">
+    <li><time>06:00</time><p>I run before the city is awake. It's cold and I go anyway. Breakfast is real food, and there's still no coffee in the house.</p></li>
+    <li><time>09:30</time><p>A research group wants to run a model ten times larger than last year's on the same number of GPUs. We spend the morning at a whiteboard. I ask the simple question first, because the simple question usually finds the problem.</p></li>
+    <li><time>13:00</time><p>A student in Lahore has sent her first patch to vLLM. It's nearly right. I write the review I would have wanted at her age: what works, what breaks, and why.</p></li>
+    <li><time>16:10</time><p>The spacecraft sends down its data. The system we built picks it up, checks it and starts work, and nobody has to touch a thing. Somebody has brought a cake. We celebrate everything on this team. I waited a long time for a team like this.</p></li>
+    <li><time>19:00</time><p>One evening a week, I teach. I tell the class that I studied commerce, and a few people at the back sit up.</p></li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <h2>How I got here</h2>
+  <ol class="road">
+    <li><time>2027</time><div><h3>I ran a real cluster</h3><p>I spent the winter on the things that scared me: Python, Terraform, AWS, and saying my answers out loud. Then I was running Kubernetes in production, with security in every step, and I was the one people called when it broke.</p></div></li>
+    <li><time>2028</time><div><h3>I moved to Germany</h3><p>My family was on solid ground first. Then I packed. I spoke the language badly, then less badly, and I worked beside engineers who were better than me on systems larger than any I had seen.</p></div></li>
+    <li><time>2030</time><div><h3>I became a vLLM maintainer</h3><p>It started with a correction to the documentation. Then a bug. Then a harder bug. I kept turning up, until one day people were waiting to hear what I thought.</p></div></li>
+    <li><time>2033</time><div><h3>I joined an AI lab</h3><p>By then I had gone all the way down, through the scheduler and the kernel to the GPU itself. When they asked me how a model produces a single word, I could start with the electricity.</p></div></li>
+    <li><time>2036</time><div><h3>My work left Earth</h3><p>I lead the computing for a space science mission, alongside people from NASA. I had wanted this since I was a child. For a few years I was sure it was impossible. That turned out to be a mood.</p></div></li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Who I became on the way</h2>
+  <div class="who">
+    <div><h3>I can say what I know</h3><p>I used to have the answer and lose it somewhere between my head and the room. I practised out loud until the words came as easily as the work.</p></div>
+    <div><h3>I learn by building</h3><p>Certificates opened the first door. Everything after that came from systems I built, broke and finally understood.</p></div>
+    <div><h3>I check the data, then I jump</h3><p>A jobs report sent a commerce student into the cloud. Every big move since has begun with evidence and ended with nerve.</p></div>
+    <div><h3>I look after my body</h3><p>I run, I lift and I eat well. Hard problems take years, and I plan to be strong for all of them.</p></div>
+    <div><h3>I tell the truth about my work</h3><p>I say what I measured, what I guessed and what I got wrong. People trust my yes because they have heard my no.</p></div>
+    <div><h3>I hold the door open</h3><p>I came into this field sideways. I look for the others who are doing the same, and I make room.</p></div>
+  </div>
+</div></section>
+
+<section class="letter"><div class="wrap">
+  <h2>A letter back to 2026</h2>
+  <p>Dear Zohaib,</p>
+  <p>It's December where you are. You have five Kubernetes certificates, a long list of things you don't know yet, and a feeling that everyone else started earlier. Some of them did. It mattered less than you think.</p>
+  <p>You'll want to know the secret, so look again at the drawing at the top of this page. Some spacecraft have an engine so weak that its push is about the weight of a sheet of paper in your hand. It can't blast its way anywhere. But it stays on, day after day, and each loop is a little wider than the last, until the Earth lets go.</p>
+  <p>That was us. I've looked for the day that changed everything and I can't find it. I find an hour of Python when you were tired. I find an interview you failed, and the list you made that night of every question you couldn't answer. I find a very small patch, a reviewer who asked for changes, and you, making the changes.</p>
+  <p>Parts of this page will turn out to be wrong. The years will slip. A door you were counting on will stay shut, and you'll take it personally for about a week. Keep the direction and redraw the path. It's a blueprint, and you're allowed to use the eraser.</p>
+  <p>You grew up believing that everything is possible. Sensible people will offer to cure you of that. Thank them, and go back to work.</p>
+  <p>I'm proud of you. I was proud of you before any of it happened.</p>
+  <p>Now close this page and do today's hour.</p>
+  <p class="sign">Zohaib</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Today's push</h2>
+  <form><fieldset>
+    <legend>Four small things. They clear themselves tomorrow.</legend>
+    <label><input type="checkbox">I wrote code for an hour without copying it</label>
+    <label><input type="checkbox">I moved my own project forward</label>
+    <label><input type="checkbox">I explained one idea out loud, in English</label>
+    <label><input type="checkbox">I trained, and I ate well</label>
+    <p id="count" role="status"></p>
+  </fieldset></form>
+</div></section>
+</main>
+<script>
+/* Ticks are kept in this browser only. */
+(function(){
+  var KEY='blueprint-2036',boxes=[].slice.call(document.querySelectorAll('input')),out=document.getElementById('count');
+  var state={day:'',ticks:[],full:[]};
+  function today(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()}
+  try{state=JSON.parse(localStorage.getItem(KEY))||state}catch(e){}
+  function roll(){if(state.day!==today()){state.day=today();state.ticks=[]}}
+  function show(){
+    boxes.forEach(function(b,i){b.checked=!!state.ticks[i]});
+    var n=state.full.length,done=state.full.indexOf(state.day)>-1;
+    out.textContent=(done?'The engine was on today. ':'')+(n?n+(n===1?' full day':' full days')+' so far.':'');
+  }
+  boxes.forEach(function(b,i){b.addEventListener('change',function(){
+    var v=b.checked;roll();state.ticks[i]=v;
+    var all=boxes.every(function(_,k){return state.ticks[k]}),at=state.full.indexOf(state.day);
+    if(all&&at<0)state.full.push(state.day);
+    if(!all&&at>-1)state.full.splice(at,1);
+    try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}
+    show();
+  })});
+  document.addEventListener('visibilitychange',function(){if(!document.hidden){roll();show()}});
+  roll();show();
+})();
+</script>
+</body>
+</html>
