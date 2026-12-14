@@ -1,0 +1,14 @@
+# Zohaib Khan
+
+> DevOps and platform engineer in Lahore, Pakistan, and a CNCF Kubestronaut (holds all five CNCF Kubernetes certifications: CKA, CKAD, CKS, KCNA, KCSA). Works on production releases, CI/CD, Azure infrastructure and pipeline security.
+
+- Role: DevOps Engineer at Constellation Dealer Group (through Contour Software, a Constellation Software company), November 2022 to present
+- Location: Lahore, Punjab, Pakistan
+- Focus: Azure DevOps and GitHub Actions pipelines, release engineering across hosted and on-premises servers, Azure (App Service, Functions, API Management, Key Vault, AI Foundry), Bicep, Kubernetes, DevSecOps
+- Other certifications: Microsoft DevOps Engineer Expert (AZ-400), Azure Solutions Architect Expert (AZ-305), Azure Administrator Associate (AZ-104), ISC2 Certified in Cybersecurity (CC)
+
+## Links
+
+- [Portfolio](https://zohaib.io/): selected work, skills and certifications
+- [LinkedIn](https://www.linkedin.com/in/zohaib-io)
+- [GitHub](https://github.com/zohaib-io)
