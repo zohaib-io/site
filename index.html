@@ -209,12 +209,12 @@ footer{border-top:1px solid var(--rule);padding:28px 0;font:12.5px var(--mono);c
     <figure class="portrait"><img src="portrait.jpg" width="800" height="1000" alt="Portrait of Zohaib Khan" onerror="this.parentNode.remove()"></figure>
   </div>
   <dl class="ledger">
-    <div><dt>production release cycles run</dt><dd>~20</dd></div>
-    <div><dt>time cut from a backend pipeline</dt><dd>58<small>%</small></dd></div>
-    <div><dt>servers covered in a release window</dt><dd>35+</dd></div>
-    <div><dt>applications with code scanning added to their pipelines</dt><dd>4</dd></div>
+    <div><dt>production releases and hotfixes shipped</dt><dd>50+</dd></div>
+    <div><dt>faster build and test pipelines after a redesign</dt><dd>58<small>%</small></dd></div>
+    <div><dt>servers across 4 regions in each release window</dt><dd>40+</dd></div>
+    <div><dt>of pipelines run with security and supply-chain scanning</dt><dd>All</dd></div>
   </dl>
-  <p class="note">January to November 2026</p>
+  <p class="note">As of December 2026</p>
 </div></header>
 
 <section id="work"><div class="wrap">
@@ -232,16 +232,16 @@ footer{border-top:1px solid var(--rule);padding:28px 0;font:12.5px var(--mono);c
       <p>When I spotted a mismatched build number, I held the on-premises rollout and put the previous build back for QA while the development team fixed the cause. It never reached customers.</p>
     </div>
     <div><ul class="facts">
-      <li><b>~20</b><span>release cycles in 2026, plus hotfixes</span></li>
-      <li><b>35+</b><span>servers in a release window</span></li>
+      <li><b>50+</b><span>production releases and hotfixes</span></li>
+      <li><b>40+</b><span>servers across 4 regions in a release window</span></li>
       <li><b>2×</b><span>self-hosted build capacity, scaled up for release nights</span></li>
     </ul></div>
   </article>
 
   <article class="case">
     <div>
-      <h3>Making a backend pipeline faster and safer</h3>
-      <p>I moved four pipelines to Linux agents, cached the packages and built the code once instead of repeatedly.</p>
+      <h3>Redesigning build and test pipelines for speed and safety</h3>
+      <p>I redesigned the build and test pipelines: moved them to Linux agents, cached dependencies, and restructured the stages so the code is built once and reused by every later stage.</p>
       <p>I also changed the order of work. Database migrations used to run even when a build failed. They now run only after the tests pass.</p>
     </div>
     <div>
@@ -268,7 +268,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0;font:12.5px var(--mono);c
   <div class="cards">
     <article class="card"><h3>Code signing without a stored secret</h3><p>Moved signing from a self-hosted machine into the release pipeline with Azure Artifact Signing and federated sign-in. Every signed executable now has a record of who signed it.</p></article>
     <article class="card"><h3>A full environment from Bicep</h3><p>Deployed about 26 Azure resources as code for a multi-service application, including Functions, API Management, Cosmos DB and Service Bus, with six service pipelines to match.</p></article>
-    <article class="card"><h3>Security scanning in the pipeline</h3><p>Worked with the security team to add Snyk static analysis to four applications, and tuned it to skip test code so developers see findings that matter.</p></article>
+    <article class="card"><h3>Security scanning in the pipeline</h3><p>Worked with the security team to put security scanning into every pipeline, including Snyk code and dependency scanning for supply-chain risk, tuned so developers see the findings that matter.</p></article>
     <article class="card"><h3>Bringing a new engineer up to speed</h3><p>Wrote the curriculum and ran the onboarding, from branching strategy to production releases. He went on to build the QA, staging and production pipelines for a new application.</p></article>
   </div>
 </div></section>
@@ -295,7 +295,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0;font:12.5px var(--mono);c
   <h2>What I'm working towards</h2>
   <dl class="rows">
     <div><dt>Kubernetes</dt><dd>Taking what the certifications taught me into production clusters, with Terraform, GitOps and observability around them.</dd></div>
-    <div><dt>DevSecOps</dt><dd>Going further than static analysis, so that security is part of every stage from commit to running workload.</dd></div>
+    <div><dt>DevSecOps</dt><dd>Going beyond pipeline scanning, so that security is part of every stage from commit to running workload.</dd></div>
     <div><dt>GPUs and inference</dt><dd>Learning how GPU workloads are scheduled on Kubernetes and how models are served, starting with vLLM.</dd></div>
   </dl>
 </div></section>
@@ -307,7 +307,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0;font:12.5px var(--mono);c
     <div><dt>Azure</dt><dd>App Service, Functions, Static Web Apps, API Management, Key Vault, Container Registry, Application Insights, AI Foundry</dd></div>
     <div><dt>Infrastructure as code</dt><dd>Bicep, ARM templates</dd></div>
     <div><dt>Containers</dt><dd>Docker, Kubernetes (certified administrator, developer and security specialist)</dd></div>
-    <div><dt>Security</dt><dd>Snyk static analysis, code signing, federated identity, secret management, least-privilege access</dd></div>
+    <div><dt>Security</dt><dd>Supply-chain security, Snyk code and dependency scanning, code signing, federated identity, secret management, least-privilege access</dd></div>
     <div><dt>Scripting and data</dt><dd>PowerShell, Bash, Python for scripting, SQL Server, PostgreSQL</dd></div>
   </dl>
 </div></section>
